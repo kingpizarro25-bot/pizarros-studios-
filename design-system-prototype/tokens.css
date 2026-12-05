@@ -1,0 +1,33 @@
+:root {
+  color-scheme: dark;
+  --ps-bg: #05070a;
+  --ps-panel: #0a1015;
+  --ps-panel-raised: #0d151b;
+  --ps-panel-soft: #111b21;
+  --ps-line: #1a2a31;
+  --ps-line-strong: #2e4650;
+  --ps-cyan: #55d8e8;
+  --ps-cyan-dim: #2e737d;
+  --ps-amber: #e8934f;
+  --ps-text: #edf4f5;
+  --ps-body: #c5d0d2;
+  --ps-muted: #8a9aa0;
+  --ps-good: #8bc99a;
+  --ps-font-body: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --ps-font-mono: "DM Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --ps-space-1: .25rem;
+  --ps-space-2: .5rem;
+  --ps-space-3: .75rem;
+  --ps-space-4: 1rem;
+  --ps-space-6: 1.5rem;
+  --ps-space-8: 2rem;
+  --ps-space-12: 3rem;
+  --ps-space-16: 4rem;
+  --ps-radius-sm: .5rem;
+  --ps-radius-md: .875rem;
+  --ps-radius-lg: 1.125rem;
+  --ps-radius-pill: 999px;
+  --ps-shadow-card: 0 18px 55px rgba(0,0,0,.22);
+  --ps-content-width: 1160px;
+  --ps-transition: 180ms ease;
+}
